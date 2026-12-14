@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f0">
+  <title>Cat Lifespan Calculator | How Long Do Cats Live? | PawYears</title>
+  <meta name="description" content="See general and indoor cat lifespan ranges and compare them with your cat’s age.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://pawyears.example/cat-lifespan-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PawYears">
+  <meta property="og:title" content="Cat Lifespan Calculator | How Long Do Cats Live? | PawYears">
+  <meta property="og:description" content="See general and indoor cat lifespan ranges and compare them with your cat’s age.">
+  <meta property="og:url" content="https://pawyears.example/cat-lifespan-calculator/">
+  <meta property="og:image" content="https://pawyears.example/assets/social.jpg">
+  <meta property="og:image:alt" content="A golden retriever beside an orange tabby">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pawyears.example/"},{"@type":"ListItem","position":2,"name":"Pet Lifespan Calculator","item":"https://pawyears.example/pet-lifespan-calculator/"},{"@type":"ListItem","position":3,"name":"Cat Lifespan Calculator","item":"https://pawyears.example/cat-lifespan-calculator/"}]}</script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="/pet-age-calculator/"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg><span class="nav-full">Age Calculator</span><span class="nav-short">Pet Age</span></a>
+      <a href="/pet-lifespan-calculator/" aria-current="page"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#heart"></use></svg><span class="nav-full">Lifespan Calculator</span><span class="nav-short">Lifespan</span></a>
+      <a class="about-nav" href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+<aside class="ad-placement ad-header" data-ad-position="header" aria-label="Advertisement" hidden></aside>
+<main id="main"><section class="tool-intro wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/pet-lifespan-calculator/">Pet Lifespan Calculator</a><span aria-hidden="true">/</span><span aria-current="page">Cat Lifespan Calculator</span></nav><div class="tool-title">
+        <span class="tool-icon pet-cat"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#cat"></use></svg></span>
+        <div><h1>Cat Lifespan Calculator</h1><p>PetMD gives 13–17 years for pet cats overall and 15–20 years as a common range for indoor cats.</p><a class="reference-link" href="#quick-reference">See the lifespan ranges <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></div>
+      </div></section>
+      <section class="calculator wrap" id="calculator" data-calculator data-mode="lifespan" aria-labelledby="calculator-title">
+  <div class="calculator-main">
+    <div class="calculator-heading">
+      <h2 id="calculator-title">Cat Lifespan Calculator</h2>
+      <a class="switch-tool" href="/cat-age-calculator/">Age calculator <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a>
+    </div>
+    <form class="calculator-form" novalidate>
+      <input type="hidden" name="pet" value="cat">
+      <div class="input-grid">
+        <div data-variant><label class="field variant-field"><span class="field-label">Living environment</span><span class="select-wrap"><select name="variant"><option value="general" selected>General pet cat</option><option value="indoor">Indoor cat</option></select><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></span></label></div>
+        <fieldset class="age-fields">
+          <legend class="field-label" data-age-label>Current age</legend>
+          <div class="age-pair">
+            <label class="age-entry"><span class="sr-only">Years</span><input inputmode="numeric" pattern="[0-9]*" name="years" maxlength="3" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">years</span></label>
+            <label class="age-entry"><span class="sr-only">Months</span><input inputmode="numeric" pattern="[0-9]*" name="months" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">months</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p id="age-error" class="form-error" hidden></p>
+      <button class="calculate-button" type="submit" disabled data-calculate><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#heart"></use></svg> <span>Calculate Lifespan</span> <svg class="icon button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></button>
+      <noscript><p class="form-error">Enable JavaScript in your browser to use the calculator. The methodology and FAQs are available below.</p></noscript>
+    </form>
+  </div>
+  <section class="result-panel" aria-label="Calculation result" aria-live="polite" aria-atomic="true" tabindex="-1" data-result><div class="result-empty"><span class="result-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#heart"></use></svg></span><p class="result-caption">Your result</p><h3>Ready when you are</h3><p>Enter an age to compare your pet’s age with the published lifespan range.</p></div></section>
+</section><aside class="ad-placement ad-result" data-ad-position="result" aria-label="Advertisement" hidden></aside>
+      <p class="privacy-line wrap"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#shield"></use></svg> Your inputs stay on your device.</p>
+      <section class="quick-reference wrap" id="quick-reference" aria-labelledby="reference-title">
+    <h2 id="reference-title">Cat lifespan reference</h2>
+    <div class="table-scroll" role="region" aria-label="Cat lifespan ranges by group" tabindex="0">
+    <table class="reference-table">
+      <caption>Cat lifespan ranges by group</caption>
+      <thead><tr><th scope="col">Pet group</th><th scope="col">Reference lifespan</th></tr></thead>
+      <tbody><tr><th scope="row">General pet cat</th><td>13–17 years</td></tr><tr><th scope="row">Indoor cat</th><td>15–20 years</td></tr></tbody>
+    </table>
+  </div><p class="reference-sources">Sources <a href="https://www.petmd.com/cat/care/how-long-do-cats-live">PetMD · How long do cats live?</a></p>
+  </section>
+      <div class="content-grid wrap">
+        <section class="article-context"><h2>General and indoor cat lifespan ranges</h2><p>PetMD describes 13–17 years as a general cat lifespan and 15–20 years as a common indoor range. Every cat’s history is different, so the general range is the useful default for mixed or uncertain living conditions.</p><p>Living environment is only one longevity factor. Breed, genetics, preventive care and exposure to hazards also affect health across a cat’s life.</p>
+          <p><a class="reference-link" href="/cat-age-calculator/">Check your cat’s life stage <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></p>
+        </section>
+        <section class="method-card" id="method" aria-labelledby="method-title">
+    <h2 id="method-title">How the calculator works</h2>
+    <p>PetMD supplies general pet cat and indoor cat reference ranges. Life stages follow International Cat Care, including separate senior and super senior stages.</p>
+    <p>We subtract the current age from the published bounds. The remaining range is a statistical reference and cannot predict an individual pet’s lifespan.</p>
+    <h3>Sources</h3><ul><li><a href="https://www.petmd.com/cat/care/how-long-do-cats-live">PetMD · How long do cats live? <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li><li><a href="https://www.icatcare.org/advice/how-to-tell-your-cats-age-in-human-years">International Cat Care · Cat age and life stage chart <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li></ul>
+  </section>
+      </div>
+      <aside class="ad-placement ad-content" data-ad-position="content" aria-label="Advertisement" hidden></aside>
+      <div class="wrap faq-wrap"><section class="faq-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq-list"><details><summary>Which option fits a cat that goes outside?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>Use the general pet cat option if the cat has regular outdoor access or if you are unsure how to classify their living environment.</p></details><details><summary>Can cats live past age 20?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>Yes. PetMD reports that some cats reach age 20 or older. The indoor reference range describes common ages.</p></details><details><summary>What stage is a 12-year-old cat?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>International Cat Care groups ages 11 through 14 as senior. The super senior stage starts at 15.</p></details></div>
+  </section></div>
+      <section class="pet-directory wrap" aria-labelledby="pets-title"><h2 id="pets-title">More pet calculators</h2><div class="pet-tiles"><article class="pet-tile pet-dog">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#dog"></use></svg></span>
+    <h3>Dog</h3>
+    <div class="pet-tile-links">
+      <a href="/dog-lifespan-calculator/">Dog lifespan <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-rabbit">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#rabbit"></use></svg></span>
+    <h3>Rabbit</h3>
+    <div class="pet-tile-links">
+      <a href="/rabbit-lifespan-calculator/">Rabbit lifespan <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-hamster">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#hamster"></use></svg></span>
+    <h3>Hamster</h3>
+    <div class="pet-tile-links">
+      <a href="/hamster-lifespan-calculator/">Hamster lifespan <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-guinea-pig">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#guinea-pig"></use></svg></span>
+    <h3>Guinea Pig</h3>
+    <div class="pet-tile-links">
+      <a href="/guinea-pig-lifespan-calculator/">Guinea Pig lifespan <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-bird">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#bird"></use></svg></span>
+    <h3>Bird</h3>
+    <div class="pet-tile-links">
+      <a href="/bird-lifespan-calculator/">Bird lifespan <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article></div></section></main>
+<aside class="ad-placement ad-footer" data-ad-position="footer" aria-label="Advertisement" hidden></aside>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a><p>© 2026 PawYears. Pet ages stay on your device.</p></div>
+    <nav aria-label="Site information"><a href="/about/">About</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>

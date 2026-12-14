@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f0">
+  <title>Dog Age Calculator | Dog Years to Human Years | PawYears</title>
+  <meta name="description" content="Find your dog’s approximate age in human years using their age and adult size.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://pawyears.example/dog-age-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PawYears">
+  <meta property="og:title" content="Dog Age Calculator | Dog Years to Human Years | PawYears">
+  <meta property="og:description" content="Find your dog’s approximate age in human years using their age and adult size.">
+  <meta property="og:url" content="https://pawyears.example/dog-age-calculator/">
+  <meta property="og:image" content="https://pawyears.example/assets/social.jpg">
+  <meta property="og:image:alt" content="A golden retriever beside an orange tabby">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pawyears.example/"},{"@type":"ListItem","position":2,"name":"Pet Age Calculator","item":"https://pawyears.example/pet-age-calculator/"},{"@type":"ListItem","position":3,"name":"Dog Age Calculator","item":"https://pawyears.example/dog-age-calculator/"}]}</script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="/pet-age-calculator/" aria-current="page"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg><span class="nav-full">Age Calculator</span><span class="nav-short">Pet Age</span></a>
+      <a href="/pet-lifespan-calculator/"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#heart"></use></svg><span class="nav-full">Lifespan Calculator</span><span class="nav-short">Lifespan</span></a>
+      <a class="about-nav" href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+<aside class="ad-placement ad-header" data-ad-position="header" aria-label="Advertisement" hidden></aside>
+<main id="main"><section class="tool-intro wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/pet-age-calculator/">Pet Age Calculator</a><span aria-hidden="true">/</span><span aria-current="page">Dog Age Calculator</span></nav><div class="tool-title">
+        <span class="tool-icon pet-dog"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#dog"></use></svg></span>
+        <div><h1>Dog Age Calculator</h1><p>At age 7, the AKC chart gives about 44 human years for a small dog, 47 for a medium dog, 50 for a large dog, and 56 for a giant dog.</p><a class="reference-link" href="#quick-reference">See the age chart <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></div>
+      </div></section>
+      <section class="calculator wrap" id="calculator" data-calculator data-mode="age" aria-labelledby="calculator-title">
+  <div class="calculator-main">
+    <div class="calculator-heading">
+      <h2 id="calculator-title">Dog Age Calculator</h2>
+      <a class="switch-tool" href="/dog-lifespan-calculator/">Lifespan calculator <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a>
+    </div>
+    <form class="calculator-form" novalidate>
+      <input type="hidden" name="pet" value="dog">
+      <div class="input-grid">
+        <div data-variant><label class="field variant-field"><span class="field-label">Adult size</span><span class="select-wrap"><select name="variant"><option value="small" selected>Small · ≤20 lb</option><option value="medium">Medium · 21–50 lb</option><option value="large">Large · 51–100 lb</option><option value="giant">Giant · &gt;100 lb</option></select><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></span></label></div>
+        <fieldset class="age-fields">
+          <legend class="field-label" data-age-label>Pet age</legend>
+          <div class="age-pair">
+            <label class="age-entry"><span class="sr-only">Years</span><input inputmode="numeric" pattern="[0-9]*" name="years" maxlength="3" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">years</span></label>
+            <label class="age-entry"><span class="sr-only">Months</span><input inputmode="numeric" pattern="[0-9]*" name="months" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">months</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p id="age-error" class="form-error" hidden></p>
+      <button class="calculate-button" type="submit" disabled data-calculate><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg> <span>Calculate Age</span> <svg class="icon button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></button>
+      <noscript><p class="form-error">Enable JavaScript in your browser to use the calculator. The methodology and FAQs are available below.</p></noscript>
+    </form>
+  </div>
+  <section class="result-panel" aria-label="Calculation result" aria-live="polite" aria-atomic="true" tabindex="-1" data-result><div class="result-empty"><span class="result-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg></span><p class="result-caption">Your result</p><h3>Ready when you are</h3><p>Enter an age to see your pet’s age comparison or life stage.</p></div></section>
+</section><aside class="ad-placement ad-result" data-ad-position="result" aria-label="Advertisement" hidden></aside>
+      <p class="privacy-line wrap"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#shield"></use></svg> Your inputs stay on your device.</p>
+      <section class="quick-reference wrap" id="quick-reference" aria-labelledby="reference-title">
+    <h2 id="reference-title">Dog age chart</h2>
+    <div class="table-scroll" role="region" aria-label="Approximate human years by adult dog size" tabindex="0">
+    <table class="reference-table">
+      <caption>Approximate human years by adult dog size</caption>
+      <thead><tr><th scope="col">Dog age</th><th scope="col">Small</th><th scope="col">Medium</th><th scope="col">Large</th><th scope="col">Giant</th></tr></thead>
+      <tbody><tr><th scope="row">1 year</th><td>15</td><td>15</td><td>15</td><td>12</td></tr><tr><th scope="row">2 years</th><td>24</td><td>24</td><td>24</td><td>22</td></tr><tr><th scope="row">3 years</th><td>28</td><td>28</td><td>28</td><td>31</td></tr><tr><th scope="row">4 years</th><td>32</td><td>32</td><td>32</td><td>38</td></tr><tr><th scope="row">5 years</th><td>36</td><td>36</td><td>36</td><td>45</td></tr><tr><th scope="row">6 years</th><td>40</td><td>42</td><td>45</td><td>49</td></tr><tr><th scope="row">7 years</th><td>44</td><td>47</td><td>50</td><td>56</td></tr><tr><th scope="row">8 years</th><td>48</td><td>51</td><td>55</td><td>64</td></tr><tr><th scope="row">9 years</th><td>52</td><td>56</td><td>61</td><td>71</td></tr><tr><th scope="row">10 years</th><td>56</td><td>60</td><td>66</td><td>79</td></tr><tr><th scope="row">11 years</th><td>60</td><td>65</td><td>72</td><td>86</td></tr><tr><th scope="row">12 years</th><td>64</td><td>69</td><td>77</td><td>93</td></tr><tr><th scope="row">13 years</th><td>68</td><td>74</td><td>82</td><td>100</td></tr><tr><th scope="row">14 years</th><td>72</td><td>78</td><td>88</td><td>107</td></tr><tr><th scope="row">15 years</th><td>76</td><td>83</td><td>93</td><td>114</td></tr><tr><th scope="row">16 years</th><td>80</td><td>87</td><td>99</td><td>121</td></tr></tbody>
+    </table>
+  </div><p class="reference-note">The AKC size cutoffs are 20, 50 and 100 lb (approximately 9, 23 and 45 kg).</p><p class="reference-sources">Sources <a href="https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/">American Kennel Club · Dog age chart</a></p>
+  </section>
+      <div class="content-grid wrap">
+        <section class="article-context"><h2>Why adult size matters</h2><p>The American Kennel Club’s chart groups dogs by adult weight. Small, medium and large dogs share some early comparison points, then diverge as they age. Giant dogs have their own track.</p><p>A dog in the first year is still developing quickly. The chart begins at age one, so the calculator uses a life stage for younger puppies. It also stops human-year comparisons beyond the last published chart age.</p>
+          <p><a class="reference-link" href="/dog-lifespan-calculator/">Compare dog lifespan ranges <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></p>
+        </section>
+        <section class="method-card" id="method" aria-labelledby="method-title">
+    <h2 id="method-title">How the calculator works</h2>
+    <p>Size-specific values come from the American Kennel Club’s 1–16 year chart. The adult weight thresholds are approximately 9, 23 and 45 kg. The calculator rounds interpolated values between chart ages. Life stages use AAHA’s framework with approximate cutoffs based on size and reference lifespan.</p>
+    
+    <h3>Sources</h3><ul><li><a href="https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/">American Kennel Club · Dog age chart <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li><li><a href="https://www.aaha.org/resources/life-stage-canine-2019/canine-life-stage-definitions/">AAHA · Canine life stage guidelines <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li></ul>
+  </section>
+      </div>
+      <aside class="ad-placement ad-content" data-ad-position="content" aria-label="Advertisement" hidden></aside>
+      <div class="wrap faq-wrap"><section class="faq-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq-list"><details><summary>Which size should I use for a puppy?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>Use their expected adult weight. For a mixed-breed puppy, a veterinarian can help estimate the adult size category.</p></details><details><summary>How old is a seven-year-old dog in human years?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>The AKC chart gives approximately 44 for a small dog, 47 for a medium dog, 50 for a large dog and 56 for a giant dog.</p></details><details><summary>When is a dog considered senior?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>AAHA places the senior phase in the final quarter of estimated lifespan. The calculator uses the selected size range as a rough guide.</p></details></div>
+  </section></div>
+      <section class="pet-directory wrap" aria-labelledby="pets-title"><h2 id="pets-title">More pet calculators</h2><div class="pet-tiles"><article class="pet-tile pet-cat">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#cat"></use></svg></span>
+    <h3>Cat</h3>
+    <div class="pet-tile-links">
+      <a href="/cat-age-calculator/">Cat age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-rabbit">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#rabbit"></use></svg></span>
+    <h3>Rabbit</h3>
+    <div class="pet-tile-links">
+      <a href="/rabbit-age-calculator/">Rabbit age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-hamster">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#hamster"></use></svg></span>
+    <h3>Hamster</h3>
+    <div class="pet-tile-links">
+      <a href="/hamster-age-calculator/">Hamster age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-guinea-pig">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#guinea-pig"></use></svg></span>
+    <h3>Guinea Pig</h3>
+    <div class="pet-tile-links">
+      <a href="/guinea-pig-age-calculator/">Guinea Pig age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-bird">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#bird"></use></svg></span>
+    <h3>Bird</h3>
+    <div class="pet-tile-links">
+      <a href="/bird-age-calculator/">Bird age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article></div></section></main>
+<aside class="ad-placement ad-footer" data-ad-position="footer" aria-label="Advertisement" hidden></aside>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a><p>© 2026 PawYears. Pet ages stay on your device.</p></div>
+    <nav aria-label="Site information"><a href="/about/">About</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>

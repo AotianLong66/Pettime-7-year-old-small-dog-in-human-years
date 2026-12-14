@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7f0">
+  <title>Pet Bird Age Calculator by Species | PawYears</title>
+  <meta name="description" content="Find a life stage for a budgerigar, cockatiel, Congo African grey or Timneh African grey.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://pawyears.example/bird-age-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="PawYears">
+  <meta property="og:title" content="Pet Bird Age Calculator by Species | PawYears">
+  <meta property="og:description" content="Find a life stage for a budgerigar, cockatiel, Congo African grey or Timneh African grey.">
+  <meta property="og:url" content="https://pawyears.example/bird-age-calculator/">
+  <meta property="og:image" content="https://pawyears.example/assets/social.jpg">
+  <meta property="og:image:alt" content="A golden retriever beside an orange tabby">
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pawyears.example/"},{"@type":"ListItem","position":2,"name":"Pet Age Calculator","item":"https://pawyears.example/pet-age-calculator/"},{"@type":"ListItem","position":3,"name":"Bird Age Calculator","item":"https://pawyears.example/bird-age-calculator/"}]}</script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="/pet-age-calculator/" aria-current="page"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg><span class="nav-full">Age Calculator</span><span class="nav-short">Pet Age</span></a>
+      <a href="/pet-lifespan-calculator/"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#heart"></use></svg><span class="nav-full">Lifespan Calculator</span><span class="nav-short">Lifespan</span></a>
+      <a class="about-nav" href="/about/">About</a>
+    </nav>
+  </div>
+</header>
+<aside class="ad-placement ad-header" data-ad-position="header" aria-label="Advertisement" hidden></aside>
+<main id="main"><section class="tool-intro wrap"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/pet-age-calculator/">Pet Age Calculator</a><span aria-hidden="true">/</span><span aria-current="page">Bird Age Calculator</span></nav><div class="tool-title">
+        <span class="tool-icon pet-bird"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#bird"></use></svg></span>
+        <div><h1>Bird Age Calculator</h1><p>Find a life stage for a budgerigar, cockatiel, Congo African grey or Timneh African grey.</p><a class="reference-link" href="#quick-reference">See the age chart <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></div>
+      </div></section>
+      <section class="calculator wrap" id="calculator" data-calculator data-mode="age" aria-labelledby="calculator-title">
+  <div class="calculator-main">
+    <div class="calculator-heading">
+      <h2 id="calculator-title">Bird Age Calculator</h2>
+      <a class="switch-tool" href="/bird-lifespan-calculator/">Lifespan calculator <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a>
+    </div>
+    <form class="calculator-form" novalidate>
+      <input type="hidden" name="pet" value="bird">
+      <div class="input-grid">
+        <div data-variant><label class="field variant-field"><span class="field-label">Bird type</span><span class="select-wrap"><select name="variant"><option value="budgie" selected>Budgerigar / Parakeet</option><option value="cockatiel">Cockatiel</option><option value="congo">Congo African grey</option><option value="timneh">Timneh African grey</option><option value="other">Other / type unknown</option></select><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></span></label></div>
+        <fieldset class="age-fields">
+          <legend class="field-label" data-age-label>Pet age</legend>
+          <div class="age-pair">
+            <label class="age-entry"><span class="sr-only">Years</span><input inputmode="numeric" pattern="[0-9]*" name="years" maxlength="3" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">years</span></label>
+            <label class="age-entry"><span class="sr-only">Months</span><input inputmode="numeric" pattern="[0-9]*" name="months" maxlength="2" autocomplete="off" placeholder="0" aria-describedby="age-error"><span aria-hidden="true">months</span></label>
+          </div>
+        </fieldset>
+      </div>
+      <p id="age-error" class="form-error" hidden></p>
+      <button class="calculate-button" type="submit" disabled data-calculate><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg> <span>Calculate Age</span> <svg class="icon button-arrow" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></button>
+      <noscript><p class="form-error">Enable JavaScript in your browser to use the calculator. The methodology and FAQs are available below.</p></noscript>
+    </form>
+  </div>
+  <section class="result-panel" aria-label="Calculation result" aria-live="polite" aria-atomic="true" tabindex="-1" data-result><div class="result-empty"><span class="result-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#clock"></use></svg></span><p class="result-caption">Your result</p><h3>Ready when you are</h3><p>Enter an age to see your pet’s age comparison or life stage.</p></div></section>
+</section><aside class="ad-placement ad-result" data-ad-position="result" aria-label="Advertisement" hidden></aside>
+      <p class="privacy-line wrap"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#shield"></use></svg> Your inputs stay on your device.</p>
+      <section class="quick-reference wrap" id="quick-reference" aria-labelledby="reference-title">
+    <h2 id="reference-title">Bird age chart</h2>
+    <div class="table-scroll" role="region" aria-label="Example bird life stages" tabindex="0">
+    <table class="reference-table">
+      <caption>Example bird life stages</caption>
+      <thead><tr><th scope="col">Pet age</th><th scope="col">Budgerigar</th><th scope="col">Cockatiel</th><th scope="col">Congo African grey</th><th scope="col">Timneh African grey</th></tr></thead>
+      <tbody><tr><th scope="row">6 months</th><td>Early life</td><td>Early life</td><td>Early life</td><td>Early life</td></tr><tr><th scope="row">3 years</th><td>Adult</td><td>Adult</td><td>Early life</td><td>Early life</td></tr><tr><th scope="row">6 years</th><td>Older adult</td><td>Adult</td><td>Adult</td><td>Adult</td></tr><tr><th scope="row">12 years</th><td>Older adult</td><td>Older adult</td><td>Adult</td><td>Adult</td></tr><tr><th scope="row">45 years</th><td>Older adult</td><td>Older adult</td><td>Older adult</td><td>Older adult</td></tr></tbody>
+    </table>
+  </div><p class="reference-sources">Sources <a href="https://vcahospitals.com/know-your-pet/budgies---general">VCA Animal Hospitals · Budgerigars</a> · <a href="https://vcahospitals.com/know-your-pet/cockatiels---general">VCA Animal Hospitals · Cockatiels</a> · <a href="https://vcahospitals.com/know-your-pet/african-grey-parrots---general">VCA Animal Hospitals · African grey parrots</a></p>
+  </section>
+      <div class="content-grid wrap">
+        <section class="article-context"><h2>A bird’s age means different things by species</h2><p>Birds have some of the biggest lifespan differences among common pets. A six-year-old budgerigar is near the lower end of its typical lifespan range, while a six-year-old African grey is still a young adult by comparison.</p><p>The stage labels are broad age categories informed by species longevity. They can help put an age in context, with room for substantial variation across individual birds.</p>
+          <p><a class="reference-link" href="/bird-lifespan-calculator/">Compare bird lifespan ranges <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#arrow"></use></svg></a></p>
+        </section>
+        <section class="method-card" id="method" aria-labelledby="method-title">
+    <h2 id="method-title">How the calculator works</h2>
+    <p>Bird stages are broad editorial categories by species. “Older adult” starts at the lower end of each VCA lifespan range. A budgerigar and an African grey can therefore be at very different stages at the same age.</p>
+    
+    <h3>Sources</h3><ul><li><a href="https://vcahospitals.com/know-your-pet/budgies---general">VCA Animal Hospitals · Budgerigars <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li><li><a href="https://vcahospitals.com/know-your-pet/cockatiels---general">VCA Animal Hospitals · Cockatiels <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li><li><a href="https://vcahospitals.com/know-your-pet/african-grey-parrots---general">VCA Animal Hospitals · African grey parrots <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a></li></ul>
+  </section>
+      </div>
+      <aside class="ad-placement ad-content" data-ad-position="content" aria-label="Advertisement" hidden></aside>
+      <div class="wrap faq-wrap"><section class="faq-section" aria-labelledby="faq-title">
+    <h2 id="faq-title">Frequently asked questions</h2>
+    <div class="faq-list"><details><summary>Is a parakeet the same as a budgerigar?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>The option refers to the budgerigar, often called a parakeet in North America. Other parakeet species need their own reference.</p></details><details><summary>Why are African greys listed separately?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>VCA reports different typical lifespans for Congo and Timneh African grey parrots, so each uses its own older-adult threshold.</p></details><details><summary>Can I enter a bird whose species I do not know?<svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#chevron"></use></svg></summary><p>Yes. Choose Other / type unknown to display the age. The life stage requires a supported species.</p></details></div>
+  </section></div>
+      <section class="pet-directory wrap" aria-labelledby="pets-title"><h2 id="pets-title">More pet calculators</h2><div class="pet-tiles"><article class="pet-tile pet-dog">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#dog"></use></svg></span>
+    <h3>Dog</h3>
+    <div class="pet-tile-links">
+      <a href="/dog-age-calculator/">Dog age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-cat">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#cat"></use></svg></span>
+    <h3>Cat</h3>
+    <div class="pet-tile-links">
+      <a href="/cat-age-calculator/">Cat age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-rabbit">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#rabbit"></use></svg></span>
+    <h3>Rabbit</h3>
+    <div class="pet-tile-links">
+      <a href="/rabbit-age-calculator/">Rabbit age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-hamster">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#hamster"></use></svg></span>
+    <h3>Hamster</h3>
+    <div class="pet-tile-links">
+      <a href="/hamster-age-calculator/">Hamster age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article><article class="pet-tile pet-guinea-pig">
+    <span class="pet-tile-icon"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#guinea-pig"></use></svg></span>
+    <h3>Guinea Pig</h3>
+    <div class="pet-tile-links">
+      <a href="/guinea-pig-age-calculator/">Guinea Pig age <svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#external"></use></svg></a>
+    </div>
+  </article></div></section></main>
+<aside class="ad-placement ad-footer" data-ad-position="footer" aria-label="Advertisement" hidden></aside>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><a class="brand" href="/" aria-label="PawYears home"><span class="brand-mark"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><use href="/assets/icons.svg#paw"></use></svg></span><span>Paw<span class="brand-accent">Years</span></span></a><p>© 2026 PawYears. Pet ages stay on your device.</p></div>
+    <nav aria-label="Site information"><a href="/about/">About</a><a href="/privacy-policy/">Privacy</a><a href="/terms/">Terms</a><a href="/contact/">Contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>
