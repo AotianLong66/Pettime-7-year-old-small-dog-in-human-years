@@ -1,28 +1,42 @@
-# 7-Year-Old Small Dog in Human Years | PawYears
+# PawYears | Pet Age and Lifespan Calculator
 
-**[Visit PawYears at pettime.ccwu.cc](https://pettime.ccwu.cc/)** · [Dog age calculator and full size chart](https://pettime.ccwu.cc/dog-age-calculator/#quick-reference)
+**[Open the live pet calculators at pettime.ccwu.cc](https://pettime.ccwu.cc/)**
 
-A **7-year-old small dog is approximately 44 human years old** on the American Kennel Club's size-based dog age chart. The small-dog category covers dogs with an adult weight of 20 lb (about 9 kg) or less.
+PawYears is a free pet age and lifespan calculator for dogs, cats, rabbits, hamsters, guinea pigs, and pet birds. Compare dog years or cat years to human years, find life stages for small pets and birds, and look up published lifespan ranges by adult dog size, cat living environment, or pet species. Enter a pet's age in years and months. The calculators run in your browser.
 
-| Adult dog size | 7 dog years in approximate human years |
-| --- | --- |
-| Small | 44 |
-| Medium | 47 |
-| Large | 50 |
-| Giant | 56 |
+## Find a calculator for your pet
 
-Use the [dog years to human years calculator](https://pettime.ccwu.cc/dog-age-calculator/) to compare other ages and adult sizes. These estimates describe broad similarities in aging. The [original AKC dog age chart](https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/) covers dog ages 1–16 years.
+| Pet | Age and life stage | Lifespan |
+| --- | --- | --- |
+| Dog | [Dog years to human years by adult size](https://pettime.ccwu.cc/dog-age-calculator/) | [Dog lifespan by size and selected breeds](https://pettime.ccwu.cc/dog-lifespan-calculator/) |
+| Cat | [Cat years to human years](https://pettime.ccwu.cc/cat-age-calculator/) | [How long do indoor and other pet cats live?](https://pettime.ccwu.cc/cat-lifespan-calculator/) |
+| Rabbit | [Rabbit age and life stages](https://pettime.ccwu.cc/rabbit-age-calculator/) | [Domestic rabbit lifespan](https://pettime.ccwu.cc/rabbit-lifespan-calculator/) |
+| Hamster | [Hamster age in months and life stage](https://pettime.ccwu.cc/hamster-age-calculator/) | [Syrian, dwarf, and Chinese hamster lifespan](https://pettime.ccwu.cc/hamster-lifespan-calculator/) |
+| Guinea pig | [Guinea pig age and life stage](https://pettime.ccwu.cc/guinea-pig-age-calculator/) | [Guinea pig lifespan reference](https://pettime.ccwu.cc/guinea-pig-lifespan-calculator/) |
+| Pet bird | [Pet bird life stage by species](https://pettime.ccwu.cc/bird-age-calculator/) | [Budgie, cockatiel, and African grey lifespan](https://pettime.ccwu.cc/bird-lifespan-calculator/) |
 
-## Pet age and lifespan calculators
+See the [pet lifespan reference chart and worked examples](docs/pet-lifespan-reference.md) to compare species and understand how the calculator uses each range.
 
-This public source snapshot includes the calculator models, static pages, assets, and tests behind PawYears. The live calculators run in your browser and accept ages in years and months.
+## 7-year-old small dog in human years
 
-- [Dog age calculator](https://pettime.ccwu.cc/dog-age-calculator/) and [dog lifespan by size and breed](https://pettime.ccwu.cc/dog-lifespan-calculator/)
-- [Cat years to human years](https://pettime.ccwu.cc/cat-age-calculator/) and [cat lifespan reference](https://pettime.ccwu.cc/cat-lifespan-calculator/)
-- [Pet age and life stage calculator](https://pettime.ccwu.cc/pet-age-calculator/) for dogs, cats, rabbits, hamsters, guinea pigs, and birds
-- [Pet lifespan comparison](https://pettime.ccwu.cc/pet-lifespan-calculator/) with published ranges and methods
+A **7-year-old small dog is approximately 44 human years old** on the American Kennel Club (AKC) chart. The small-dog category covers an adult weight of up to 20 lb (about 9 kg).
 
-PawYears is an English-language pet age and lifespan calculator for dogs, cats, rabbits, hamsters, guinea pigs, and birds. The website uses static HTML, CSS, and browser JavaScript. All pet age calculations run on the visitor’s device.
+| Adult dog size | Adult weight | 7 dog years in approximate human years |
+| --- | --- | --- |
+| Small | Up to 20 lb | 44 |
+| Medium | 21–50 lb | 47 |
+| Large | 51–100 lb | 50 |
+| Giant | Over 100 lb | 56 |
+
+The [AKC chart](https://www.akc.org/expert-advice/health/how-to-calculate-dog-years-to-human-years/) covers ages 1–16 and gives a different comparison for each adult-size group. Use the [full dog age chart](https://pettime.ccwu.cc/dog-age-calculator/#quick-reference) to look up another age.
+
+## How old is my cat in human years?
+
+A 6-month-old kitten compares to about 10 human years, and a 2-year-old cat compares to about 24. PawYears uses International Cat Care's reference chart and shows the cat's life stage alongside the comparison. [Cat age chart and calculator](https://pettime.ccwu.cc/cat-age-calculator/#quick-reference) · [International Cat Care reference](https://www.icatcare.org/advice/how-to-tell-your-cats-age-in-human-years)
+
+## About this project
+
+This repository contains the PawYears calculator models, static pages, assets, website generator, and tests. It uses HTML, CSS, and native JavaScript. Explore the [pet data and sources](public/assets/pet-data.mjs) and the [calculation models](public/assets/models.mjs), or run the site locally.
 
 ## Run locally
 
