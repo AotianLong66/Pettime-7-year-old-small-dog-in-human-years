@@ -38,6 +38,13 @@ A 6-month-old kitten compares to about 10 human years, and a 2-year-old cat comp
 
 This repository contains the PawYears calculator models, static pages, assets, website generator, and tests. It uses HTML, CSS, and native JavaScript. Explore the [pet data and sources](public/assets/pet-data.mjs) and the [calculation models](public/assets/models.mjs), or run the site locally.
 
+## About the developer
+
+PawYears is developed by Aotian Long (龙傲天). Visit the developer’s personal blog for project notes and technical updates:
+
+- [aotianbook.ccwu.cc](https://aotianbook.ccwu.cc/)
+- [aotianbook.pages.dev](https://aotianbook.pages.dev/)
+
 ## Run locally
 
 Use Node.js 20 or newer for the build, local server, and tests. The project has zero npm dependencies.
