@@ -44,6 +44,7 @@ PawYears is developed by Aotian Long (龙傲天). Visit the developer’s person
 
 - [aotianbook.ccwu.cc](https://aotianbook.ccwu.cc/)
 - [aotianbook.pages.dev](https://aotianbook.pages.dev/)
+- Email: [z1900455774@outlook.com](mailto:z1900455774@outlook.com)
 
 ## Run locally
 
